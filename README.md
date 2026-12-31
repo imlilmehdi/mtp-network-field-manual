@@ -15,8 +15,8 @@ Open it on phone or desktop. After the first load it can be installed as a PWA a
 - **Bilingual Persian / English** with full RTL/LTR switching; Persian is the default.
 - Every command explains **what it is for, why it helps, when to use it, risk level, safety/rollback notes, difficulty, and a filled example**.
 - Instant search and filters by category, risk, difficulty, and favorites; one-click copy.
-- **Interactive terminal labs:** 6 scenarios and 34 steps across network troubleshooting, Linux/systemd, MikroTik NAT, Cisco VLANs, VoIP/PJSIP, and Linux security. Type commands, get simulated output and instant correction, use progressive hints, skip with explanation, and receive a score out of 100 with a review list. Nothing runs on your real system.
-- 5 zero-to-production workflows, 17 practice drills, and a 20-question quiz.
+- **Interactive terminal labs:** 18 scenarios and 94 steps across network troubleshooting, Linux/systemd, MikroTik NAT, Cisco VLANs, VoIP/PJSIP, and Linux security. Type commands, get simulated output and instant correction, use progressive hints, skip with explanation, and receive a score out of 100 with a review list. Nothing runs on your real system.
+- 5 zero-to-production workflows (40 detailed steps, each with copy-ready commands, explanation and verification), 17 practice drills, and a 20-question quiz.
 - Favorites and practice progress saved locally; JSON/Markdown export; print/PDF.
 - Clean card home menu, quick tools, and bottom navigation; dark/light themes; mobile layout with no overflowing text.
 - Offline-first single file with PWA support for internet outages.
