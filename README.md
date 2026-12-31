@@ -1,54 +1,68 @@
 # MTP Network Field Manual
 
-> A professional, offline-first, searchable command reference for **Network Engineering, Linux, MikroTik, Cisco, VoIP and infrastructure operations**.
+**دفترچه میدانی شبکه، لینوکس و VoIP** — مرجع دوزبانه و آفلاین مهندسی شبکه و زیرساخت، ساخته‌شده توسط **مهدی ترکمان پری** (Network Engineer & Infrastructure Specialist).
 
-Built for **Mehdi Torkaman Pari** — Network Engineer & Infrastructure Specialist.
+**461 commands across 24 categories** covering Linux, systemd, network troubleshooting, DNS/DHCP, MikroTik RouterOS, Cisco switching and routing, OSPF/BGP and subnetting, VPN, firewall and hardening, VoIP (Asterisk / FreePBX / Issabel), packet capture, monitoring, backup, virtualization, web/TLS, wireless, IPv6, HA/QoS, automation and Git, Proxmox and Docker, databases and mail, LVM/RAID/NFS, and advanced security auditing.
 
-## Highlights
+## Live demo
 
-- **129 practical commands** across 17 categories
-- Single self-contained `index.html`: no build step, no CDN, no tracking
-- Instant search by command, symptom, protocol or intent
-- Click any command to copy it
-- Responsive dark interface for desktop and mobile
-- Original content written for Mehdi's field: MikroTik RouterOS, Cisco switching/routing, Linux/systemd, DNS/DHCP, VPN, firewall/hardening, Asterisk/FreePBX/Issabel/SIP/RTP, packet capture, monitoring, backup, KVM/ZFS/TrueNAS, Nginx/TLS and wireless
+**https://imlilmehdi.github.io/mtp-network-field-manual/**
 
-## Categories
+Open it on phone or desktop. After the first load it can be installed as a PWA and used offline.
 
-- **Linux Administration** — Daily server operations, files, users and permissions.
-- **systemd & Services** — Units, logs, timers and boot analysis.
-- **Network Troubleshooting** — Layer-by-layer reachability and socket diagnosis.
-- **DNS & DHCP** — Name resolution and address assignment.
-- **MikroTik RouterOS** — Router, firewall, queues, VPN and diagnostics.
-- **Cisco Switching** — VLANs, trunks, STP, EtherChannel and port security.
-- **Cisco Routing** — IOS routing, NAT, ACLs and diagnostics.
-- **Routing & Subnetting** — OSPF, BGP, static routes and address planning.
-- **VPN & Tunnels** — WireGuard, IPsec and OpenVPN operations.
-- **Firewall & Hardening** — nftables, iptables, UFW, SSH and audit.
-- **VoIP: Asterisk / FreePBX / Issabel** — SIP trunks, extensions, calls and RTP.
-- **Packet Capture & Wireshark** — tcpdump filters and capture hygiene.
-- **Monitoring & Logs** — SNMP, Zabbix, syslog and health checks.
-- **Backup & Recovery** — rsync, tar, snapshots and restore checks.
-- **Virtualization & Storage** — KVM, libvirt, VMware and TrueNAS/ZFS.
-- **Web, Nginx & TLS** — HTTP services and certificate operations.
-- **Wireless** — Wi-Fi survey, channels and client diagnosis.
+## Features
 
-## Usage
+- **Bilingual Persian / English** with full RTL/LTR switching; Persian is the default.
+- Every command explains **what it is for, why it helps, when to use it, risk level, safety/rollback notes, difficulty, and a filled example**.
+- Instant search and filters by category, risk, difficulty, and favorites; one-click copy.
+- **Interactive terminal labs:** 6 scenarios and 34 steps across network troubleshooting, Linux/systemd, MikroTik NAT, Cisco VLANs, VoIP/PJSIP, and Linux security. Type commands, get simulated output and instant correction, use progressive hints, skip with explanation, and receive a score out of 100 with a review list. Nothing runs on your real system.
+- 5 zero-to-production workflows, 17 practice drills, and a 20-question quiz.
+- Favorites and practice progress saved locally; JSON/Markdown export; print/PDF.
+- Clean card home menu, quick tools, and bottom navigation; dark/light themes; mobile layout with no overflowing text.
+- Offline-first single file with PWA support for internet outages.
+- Font Awesome icons embedded as offline SVG (no emoji, no CDN). Icons: Font Awesome Free (CC BY 4.0).
 
-Open `index.html` in any browser, or enable GitHub Pages from the repository root.
+## How to run
+
+### Option 1 — GitHub Pages (easiest)
+
+Open the live demo above. No installation, account, or server is required.
+
+### Option 2 — Offline single file
+
+Download or clone this repository and open `index.html` in any modern browser (double-click it). No internet, build step, package manager, or server is required.
 
 ```bash
-xdg-open index.html
+git clone https://github.com/imlilmehdi/mtp-network-field-manual.git
+cd mtp-network-field-manual
+# then open index.html in your browser
 ```
+
+### Option 3 — Local server (optional, enables PWA install locally)
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
 
 ## Safety
 
-Commands are operational references. Replace placeholders such as `<HOST>`, `<IFACE>` and `<SERVICE>` before use, review changes before applying them, and run diagnostics only on systems you own or are authorized to administer. No credentials, private addresses or production configurations are included.
+High-risk commands are clearly marked. Before running anything on a real system, take a backup, confirm the target, and prepare a rollback plan. Use these commands only on systems you own or are explicitly authorized to administer. The interactive labs are simulations and never execute commands on your machine.
+
+## Repository contents
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | The complete offline application (UI, data, labs, quiz) |
+| `manifest.webmanifest` | PWA manifest |
+| `sw.js` | Service worker for offline caching |
+| `icon.svg` | App icon |
+| `LICENSE` | Copyright notice |
 
 ## Author
 
-Mehdi Torkaman Pari — https://mahditorkamanpari.ir — https://github.com/imlilmehdi
+**Mehdi Torkaman Pari** — Network Engineer & Infrastructure Specialist  
+Website: https://mahditorkamanpari.ir · GitHub: https://github.com/imlilmehdi
 
-## License
-
-© Mehdi Torkaman Pari. All rights reserved.
+Copyright © Mehdi Torkaman Pari. All rights reserved.
