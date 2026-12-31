@@ -277,7 +277,7 @@ section[id],div[id]{scroll-margin-top:86px}
     <button data-tool="osi"><span class="qi"><svg class="fa" aria-hidden="true"><use href="#fa-layer-group"/></svg></span><span>OSI Model</span></button>
     <button onclick="window.print()"><span class="qi"><svg class="fa" aria-hidden="true"><use href="#fa-file-pdf"/></svg></span><span data-i="qPdf">خروجی PDF</span></button>
   </div></section>
-  <section class="about-card"><div class="about-mark">MTP</div><div><h2 data-i="about">درباره MTP</h2><p data-i="aboutSub">اطلاعات بیشتر، نسخه و امکانات</p><p>Copyright © Mehdi Torkaman Pari. All rights reserved.</p><p dir="ltr" style="font-size:.78rem">Icons: Font Awesome Free (CC BY 4.0)</p></div></section>
+  <section class="about-card"><div class="about-mark">MTP</div><div><h2 data-i="about">درباره MTP</h2><p data-i="aboutSub">اطلاعات بیشتر، نسخه و امکانات</p><p dir="ltr" style="font-size:.82rem;font-weight:700">Build v6 · 461 commands · 18 labs (94 steps) · 5 workflows (40 steps)</p><p>Copyright © Mehdi Torkaman Pari. All rights reserved.</p><p dir="ltr" style="font-size:.78rem">Icons: Font Awesome Free (CC BY 4.0)</p></div></section>
 </section>
 
 <div class="layout" id="commands">
@@ -408,7 +408,7 @@ document.addEventListener('keydown',e=>{const a=document.activeElement;if(e.key=
 let deferredPrompt=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBtn').hidden=false});
 $('installBtn').onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installBtn').hidden=true}};
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){let swReloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(swReloaded||!sessionStorage.getItem('mtp-sw-controlled'))return;swReloaded=true;location.reload()});if(navigator.serviceWorker.controller)sessionStorage.setItem('mtp-sw-controlled','1');navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{})}
 document.addEventListener('click',e=>{
  const fs=e.target.closest('[data-focus-search]');if(fs){setTimeout(()=>$('q').focus(),350)}
  const sf=e.target.closest('[data-show-favs]');if(sf){$('favF').checked=true;render()}
